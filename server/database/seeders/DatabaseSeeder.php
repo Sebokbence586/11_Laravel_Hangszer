@@ -5,7 +5,7 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-
+use Illuminate\Support\Facades\DB;
 class DatabaseSeeder extends Seeder
 {
     use WithoutModelEvents;
@@ -15,6 +15,16 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-         $this->call(InstrumentSeeder::class);
+          //Mielőtt seedelünk, minden táblát töröljünk le.
+        DB::statement('DELETE FROM products');
+        DB::statement('DELETE FROM users');
+
+
+
+        //Ami Seeder osztály itt fel van sorolva, annak lefut a run() metódusa
+        $this->call([
+            UserSeeder::class,
+            InstrumentSeeder::class,
+        ]);
     }
 }
