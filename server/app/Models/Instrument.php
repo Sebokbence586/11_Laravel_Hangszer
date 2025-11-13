@@ -7,6 +7,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class Instrument extends Model
 {
+        public $timestamps = true;
     /** @use HasFactory<\Database\Factories\InstrumentFactory> */
     use HasFactory;
 }

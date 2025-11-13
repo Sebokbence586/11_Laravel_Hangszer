@@ -5,7 +5,7 @@ use App\Models\Instrument;
 
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-
+use Illuminate\Support\Facades\DB;
 class InstrumentSeeder extends Seeder
 {
     /**
