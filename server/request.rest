@@ -6,7 +6,7 @@
 ### @token = 12|ibiwTdr77o8ppToh1tBxIkckBNb8ECjIjLgaweTaa757cdef
 
 ### teszt
-get {{host}}/api/
+get {{host}}/api/x
 
 
 ### get instrument
@@ -14,7 +14,7 @@ get {{host}}/api/instrument
 
 
 ### get instrument by id
-get {{host}}/api/instrument/5023333
+get {{host}}/api/instrument/5
 
 
 ### post instrument
@@ -24,7 +24,6 @@ Content-Type: application/json
 
 {
     "name": "Bogyós",
-    "id": "3333",
     "description": "Kézzel termelt egészség",
     "brand": "https:\/\/hur.webmania.cc\/img\/malna.jpg",
     "price": 8000,
@@ -32,12 +31,12 @@ Content-Type: application/json
 }
 
 ### delete instrument by id
-delete {{host}}/api/instrument/104
+delete {{host}}/api/instrument/1
 Accept: application/json
 Content-Type: application/json
 
 ### post instrument
-PATCH {{host}}/api/instrument/109
+PATCH {{host}}/api/instrument/4
 Accept: application/json
 Content-Type: application/json
 

@@ -7,17 +7,16 @@ use Illuminate\Database\Eloquent\Model;
 
 class Instrument extends Model
 {
-        public $timestamps = true;
+        public $timestamps = false;
     /** @use HasFactory<\Database\Factories\InstrumentFactory> */
     use HasFactory;
 
     protected $fillable = [
-        'category',
         'name',
         'description',
-        'picture',
+        'brand',
         'price',
-        'stock',
+        'quantity',
     ];
 
     protected $hidden =[
