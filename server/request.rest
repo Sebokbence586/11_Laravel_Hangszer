@@ -23,12 +23,12 @@ Accept: application/json
 Content-Type: application/json
 
 {
-    "category": "Bogyós",
-    "name": "f3333",
+    "name": "Bogyós",
+    "id": "3333",
     "description": "Kézzel termelt egészség",
-    "picture": "https:\/\/hur.webmania.cc\/img\/malna.jpg",
+    "brand": "https:\/\/hur.webmania.cc\/img\/malna.jpg",
     "price": 8000,
-    "stock": 22
+    "quantity": 22
 }
 
 ### delete instrument by id
@@ -43,5 +43,5 @@ Content-Type: application/json
 
 {
     "price": 1002,
-    "stock": 200
+    "quantity": 200
 }
