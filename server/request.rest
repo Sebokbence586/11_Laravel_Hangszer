@@ -7,3 +7,41 @@
 
 ### teszt
 get {{host}}/api/
+
+
+### get instrument
+get {{host}}/api/instrument
+
+
+### get instrument by id
+get {{host}}/api/instrument/5023333
+
+
+### post instrument
+POST  {{host}}/api/instrument
+Accept: application/json
+Content-Type: application/json
+
+{
+    "category": "Bogyós",
+    "name": "f3333",
+    "description": "Kézzel termelt egészség",
+    "picture": "https:\/\/hur.webmania.cc\/img\/malna.jpg",
+    "price": 8000,
+    "stock": 22
+}
+
+### delete instrument by id
+delete {{host}}/api/instrument/104
+Accept: application/json
+Content-Type: application/json
+
+### post instrument
+PATCH {{host}}/api/instrument/109
+Accept: application/json
+Content-Type: application/json
+
+{
+    "price": 1002,
+    "stock": 200
+}
