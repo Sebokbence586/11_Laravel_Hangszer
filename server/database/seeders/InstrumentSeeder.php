@@ -41,7 +41,7 @@ if (Instrument::count() === 0) {
             $this->command->warn("A tábla nem üres, nem töltöttem újra.");
         }
          ini_set('memory_limit', '256M');
-        Instrument::factory()->count(10000)->create();
+        Instrument::factory()->count(100)->create();
     } 
     
 }

@@ -24,6 +24,12 @@ class InstrumentFactory extends Factory
         ['category' => 'Magyaros', 'name' => 'Szilva', 'description' => 'A falusi kincs', 'picture' => 'https://hur.webmania.cc/img/szilva.jpg'],
     ];
 
+      protected function withFaker()
+    {
+        // Manuális beállítás az app config felülírására
+        return \Faker\Factory::create('hu_HU');
+    }
+
 
     /**
      * Define the model's default state.
@@ -46,6 +52,15 @@ class InstrumentFactory extends Factory
             // Véletlen adatok a Faker segítségével
             'price' => $this->faker->numberBetween(500, 5000), // Véletlen ár 500 és 5000 között
             'stock' => $this->faker->numberBetween(0, 1000),   // Véletlen raktárkészlet 0 és 1000 között
+
+              'personName' => $this->faker->name(),
+            'zipcode' => $this->faker->postcode(),
+            'city' => $this->faker->city(),
+            'adress' => $this->faker->address(),
+            'phone' => $this->faker->phoneNumber(),
+            'dob' => $this->faker->date('Y-m-d'),
+
         ];
+
     }
 }
