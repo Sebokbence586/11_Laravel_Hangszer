@@ -9,7 +9,6 @@ const cartTotal = document.getElementById("cart-total");
 let products = [];
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-// 🟢 Termékek betöltése
 async function loadProducts() {
   const res = await fetch(API_URL);
   if (!res.ok) {
@@ -19,11 +18,11 @@ async function loadProducts() {
 
   const json = await res.json();
   console.log("API válasz:", json);
-  products = json.data; // ✅ csak a terméktömb
+  products = json.data;
   renderProducts(products);
 }
 
-// 🎨 Termékkártyák kirajzolása
+
 function renderProducts(items) {
   productList.innerHTML = "";
   if (!items || items.length === 0) {
@@ -49,14 +48,12 @@ function renderProducts(items) {
   });
 }
 
-// 🔍 Keresés
 searchInput.addEventListener("input", e => {
   const q = e.target.value.toLowerCase();
   const filtered = products.filter(p => p.name.toLowerCase().includes(q));
   renderProducts(filtered);
 });
 
-// 🛒 Kosár funkciók
 function addToCart(id) {
   const item = products.find(p => p.id === id);
   const existing = cart.find(c => c.id === id);
@@ -102,7 +99,7 @@ function updateCartDisplay() {
         <button class="btn btn-sm btn-outline-secondary" onclick="changeQty(${c.id}, 1)">+</button>
       </td>
       <td>${subtotal} Ft</td>
-      <td><button class="btn btn-sm btn-danger" onclick="removeFromCart(${c.id})">❌</button></td>
+      <td><button class="btn btn-sm btn-danger" onclick="removeFromCart(${c.id})"></button></td>
     `;
     cartItems.appendChild(tr);
   });
@@ -111,13 +108,12 @@ function updateCartDisplay() {
   cartCount.textContent = cart.reduce((sum, i) => sum + i.qty, 0);
 }
 
-// 🧾 Rendelés leadása (csak frontend)
 document.getElementById("checkout").addEventListener("click", () => {
   if (cart.length === 0) {
     alert("A kosár üres!");
     return;
   }
-  alert("Köszönjük a rendelést! 😊");
+  alert("Köszönjük a rendelést!");
   cart = [];
   saveCart();
   updateCartDisplay();
