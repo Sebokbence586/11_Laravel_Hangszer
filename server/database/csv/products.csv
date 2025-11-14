@@ -1,13 +1,13 @@
 id;name;description;brand;price;quantity
-100,Húros;Gitár;Klasszikus hangszerek mestere;https://hur.webmania.cc/img/gitar.jpg;https://images.pexels.com/photos/164832/pexels-photo-164832.jpeg;3800;500
-101,Húros;Hegedű;Az elegancia hangja;https://hur.webmania.cc/img/hegedu.jpg;https://images.pexels.com/photos/164835/pexels-photo-164835.jpeg;3250;120
-102,Húros;Cselló;Mély és gazdag hangzás;https://hur.webmania.cc/img/csello.jpg;https://images.pexels.com/photos/164836/pexels-photo-164836.jpeg;1700;40
-103,Húros;Brácsa;Kisebb test nagy hang;https://hur.webmania.cc/img/bracsa.jpg;https://images.pexels.com/photos/164837/pexels-photo-164837.jpeg;1440;0
-104,Fúvós;Furulya;Mezei dallamok;https://hur.webmania.cc/img/furulya.jpg;https://images.pexels.com/photos/164838/pexels-photo-164838.jpeg;3200;100
-105,Fúvós;Síp;A természet hangja;https://hur.webmania.cc/img/sip.jpg;https://images.pexels.com/photos/164839/pexels-photo-164839.jpeg;900;10
-106,Fúvós;Klarinét;Édes mint a méz;https://hur.webmania.cc/img/klarinet.jpg;https://images.pexels.com/photos/164840/pexels-photo-164840.jpeg;990;25
-107,Fúvós;Szaxofon;Jazz és soul varázsa;https://hur.webmania.cc/img/szaxofon.jpg;https://images.pexels.com/photos/164841/pexels-photo-164841.jpeg;750;100
-108,Ütős;Dob;Fényes ritmusok;https://hur.webmania.cc/img/dob.jpg;https://images.pexels.com/photos/164842/pexels-photo-164842.jpeg;1300;170
-109,Ütős;Bongó;A falusi hangulat;https://hur.webmania.cc/img/bongo.jpg;https://images.pexels.com/photos/164843/pexels-photo-164843.jpeg;600;300
-110,Ütős;Tamburin;Ritmusos játék;https://hur.webmania.cc/img/tamburin.jpg;https://images.pexels.com/photos/164844/pexels-photo-164844.jpeg;900;300
-111,Ütős;Cajon;A modern falusi kincs;https://hur.webmania.cc/img/cajon.jpg;https://images.pexels.com/photos/164845/pexels-photo-164845.jpeg;770;200
+100,HúrosGitár;Klasszikus hangszerek mestere;https://hur.webmania.cc/img/gitar.jpg;https://images.pexels.com/photos/164832/pexels-photo-164832.jpeg;3800;500
+101,HúrosHegedű;Az elegancia hangja;https://hur.webmania.cc/img/hegedu.jpg;https://images.pexels.com/photos/164835/pexels-photo-164835.jpeg;3250;120
+102,HúrosCselló;Mély és gazdag hangzás;https://hur.webmania.cc/img/csello.jpg;https://images.pexels.com/photos/164836/pexels-photo-164836.jpeg;1700;40
+103,HúrosBrácsa;Kisebb test nagy hang;https://hur.webmania.cc/img/bracsa.jpg;https://images.pexels.com/photos/164837/pexels-photo-164837.jpeg;1440;0
+104,FúvósFurulya;Mezei dallamok;https://hur.webmania.cc/img/furulya.jpg;https://images.pexels.com/photos/164838/pexels-photo-164838.jpeg;3200;100
+105,FúvósSíp;A természet hangja;https://hur.webmania.cc/img/sip.jpg;https://images.pexels.com/photos/164839/pexels-photo-164839.jpeg;900;10
+106,FúvósKlarinét;Édes mint a méz;https://hur.webmania.cc/img/klarinet.jpg;https://images.pexels.com/photos/164840/pexels-photo-164840.jpeg;990;25
+107,FúvósSzaxofon;Jazz és soul varázsa;https://hur.webmania.cc/img/szaxofon.jpg;https://images.pexels.com/photos/164841/pexels-photo-164841.jpeg;750;100
+108,ÜtősDob;Fényes ritmusok;https://hur.webmania.cc/img/dob.jpg;https://images.pexels.com/photos/164842/pexels-photo-164842.jpeg;1300;170
+109,ÜtősBongó;A falusi hangulat;https://hur.webmania.cc/img/bongo.jpg;https://images.pexels.com/photos/164843/pexels-photo-164843.jpeg;600;300
+110,ÜtősTamburin;Ritmusos játék;https://hur.webmania.cc/img/tamburin.jpg;https://images.pexels.com/photos/164844/pexels-photo-164844.jpeg;900;300
+111,ÜtősCajon;A modern falusi kincs;https://hur.webmania.cc/img/cajon.jpg;https://images.pexels.com/photos/164845/pexels-photo-164845.jpeg;770;200

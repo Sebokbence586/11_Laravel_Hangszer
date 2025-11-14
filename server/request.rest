@@ -6,7 +6,7 @@
 ### @token = 12|ibiwTdr77o8ppToh1tBxIkckBNb8ECjIjLgaweTaa757cdef
 
 ### teszt
-get {{host}}/api/x
+get {{host}}/api/
 
 
 ### get instrument

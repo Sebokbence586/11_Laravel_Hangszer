@@ -16,7 +16,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
           //Mielőtt seedelünk, minden táblát töröljünk le.
-        DB::statement('DELETE FROM products');
+        DB::statement('DELETE FROM instruments');
         DB::statement('DELETE FROM users');
 
 
@@ -26,5 +26,7 @@ class DatabaseSeeder extends Seeder
             UserSeeder::class,
             InstrumentSeeder::class,
         ]);
+
+
     }
 }

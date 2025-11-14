@@ -1,47 +1,54 @@
 <?php
 
 namespace Database\Seeders;
-use App\Models\Instrument;
 
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\Instrument;
 use Illuminate\Database\Seeder;
-use Illuminate\Support\Facades\DB;
+
 class InstrumentSeeder extends Seeder
 {
-    /**
-     * Run the database seeds.
-     */
-    //$data: Felöltés fájlból (database/csv/produts.csv)
-
-
     public function run(): void
     {
-        //
-       $filePath = database_path('csv/products.csv');
-        $data = [];
+        $filePath = database_path('csv/products.csv');
+
         $rows = file($filePath, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES);
+        $data = [];
+
+        // Első sor fejléc → kihagyjuk
         for ($i = 1; $i < count($rows); $i++) {
-        $cols = explode(';', $rows[$i]);
-         $data[] = [
-             'name' => $cols[1],
-             'description' => $cols[2],
-             'brand' => $cols[3],
-             'price' => $cols[4],             
-             'quantity' => $cols[5]         
 
-    
-    ]; 
-    
-}   
+            $cols = explode(';', $rows[$i]);
 
-if (Instrument::count() === 0) {
-            Instrument::insert($data);
-            $this->command->info(count($data) . " sor importálva.");
-        } else {
-            $this->command->warn("A tábla nem üres, nem töltöttem újra.");
+            // CSV oszlopok:
+            // id; category; name; description; brand; picture1; picture2; price; quantity
+
+            $data[] = [
+                'name'           => $cols[1],
+                'description'    => $cols[2],
+                'brand'          => $cols[3],
+                'price'          => (int)$cols[4],
+                'quantity'       => (int)$cols[5],
+
+                'personName'        => null,
+                'zipcode'           => null,
+                'city'              => null,
+                'adress'            => null,
+                'phone'             => null,
+                'dob'               => null,
+                'is_published'      => false,
+                'start_date'        => null,
+                'scheduled_posting' => null,
+                'delivery_time'     => '09:00:00',
+                'final_price'       => 0.00,
+
+                'created_at'        => now(),
+                'updated_at'        => now(),
+            ];
         }
-         ini_set('memory_limit', '256M');
-        Instrument::factory()->count(100)->create();
-    } 
-    
+
+        Instrument::truncate();
+        Instrument::insert($data);
+
+        $this->command->info(count($data) . " sor importálva.");
+    }
 }
